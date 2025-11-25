@@ -236,9 +236,6 @@ def prompt_video(url):
         4. **Fairness**: Pertimbangkan bahwa nervousness dalam video adalah hal normal
         5. **Context**: Jika ada informasi tambahan yang relevan, sebutkan dalam justifikasi
 
-        ---
-
-        Selesaikan penilaian Anda dengan format di atas. Pastikan setiap skor disertai justifikasi yang jelas dan evidence spesifik.
         """
     
     return prompt
